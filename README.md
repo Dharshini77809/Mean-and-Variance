@@ -80,7 +80,9 @@ print("Variance=",variance)
 
 
 # Output : 
-![Uploading image.png…]()
+
+<img width="372" height="337" alt="image" src="https://github.com/user-attachments/assets/4f7ff58a-b01a-4c93-b02c-ee2c80c66d8a" />
+
 
 # Results :
 The mean and variance of arrivals of objects from feeder using probability distribution are calculated.
